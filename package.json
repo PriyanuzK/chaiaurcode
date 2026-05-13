@@ -1,0 +1,16 @@
+{
+  "name": "chaiaurcode",
+  "version": "1.0.0",
+  "main": "day1.js",
+  "scripts": {
+    "start": "node day1.js",
+    "dev": "nodemon day1.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
